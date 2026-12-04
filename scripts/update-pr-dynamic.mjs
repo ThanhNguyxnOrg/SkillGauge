@@ -1,4 +1,4 @@
-import { execSync } from 'child_process';
+import { execFileSync } from 'child_process';
 import * as fs from 'fs';
 import * as path from 'path';
 import { auditSkill, auditSkillAsync } from '../packages/core/dist/index.js';
@@ -22,7 +22,7 @@ async function main() {
   console.log(`Checking open Pull Request for branch: ${branchName}`);
   let prs;
   try {
-    const prJsonStr = execSync(`gh pr list --head "${branchName}" --json number,body,title`).toString().trim();
+    const prJsonStr = execFileSync('gh', ['pr', 'list', '--head', branchName, '--json', 'number,body,title']).toString().trim();
     prs = JSON.parse(prJsonStr);
   } catch (err) {
     console.error('Failed to list Pull Requests using gh CLI:', err.message);
@@ -117,7 +117,7 @@ async function main() {
 
   try {
     console.log(`Updating PR #${pr.number} description...`);
-    execSync(`gh pr edit ${pr.number} --body-file "${bodyFilePath}"`);
+    execFileSync('gh', ['pr', 'edit', String(pr.number), '--body-file', bodyFilePath]);
     console.log('Successfully updated Pull Request description with Phase 2 results!');
   } catch (err) {
     console.error('Failed to edit Pull Request description using gh CLI:', err.message);

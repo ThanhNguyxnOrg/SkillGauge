@@ -5,6 +5,7 @@ import { glob } from 'glob';
 import * as fs from 'fs';
 import * as path from 'path';
 import { getNormalizedHash } from './content-hash.cjs';
+import { parseGitUrl } from './parse-git-url.js';
 import { execFileSync } from 'child_process';
 import * as os from 'os';
 import { auditSkill, auditSkillAsync, auditPackage, VirtualFile, optimizeSkill, runDynamicTests, isDuplicateEntry, nearDupeWarnings, getRepositoryName as coreGetRepositoryName } from '@skillgauge/core';
@@ -23,26 +24,6 @@ function getRepositoryName(filePath: string): string {
     return getGitOrWorkspaceRepoName(filePath);
   }
   return coreGetRepositoryName(filePath, () => getGitOrWorkspaceRepoName(filePath));
-}
-
-function parseGitUrl(url: string): { owner: string; repo: string } {
-  const normalized = url.trim();
-  const identifier = /^[A-Za-z0-9_.-]+$/;
-  if (!normalized.startsWith('http://') && !normalized.startsWith('https://') && !normalized.includes('@') && normalized.includes('/')) {
-    const parts = normalized.split('/');
-    if (parts.length === 2 && parts.every(part => identifier.test(part))) {
-      return { owner: parts[0], repo: parts[1] };
-    }
-  }
-  const match = normalized.match(/(?:github\.com[\/:])([^\/]+)\/([^\/]+?)(?:\.git)?\/?$/);
-  if (match) {
-    const owner = match[1];
-    const repo = match[2].replace(/\.git$/, '');
-    if (identifier.test(owner) && identifier.test(repo)) {
-      return { owner, repo };
-    }
-  }
-  throw new Error(`Unsupported Git repository URL or identifier "${url}". Use "owner/repo" or a GitHub HTTPS/SSH URL.`);
 }
 
 function isGitTarget(target: string): boolean {

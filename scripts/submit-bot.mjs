@@ -20,8 +20,9 @@ if (!repoUrl) {
 // Helper to parse owner/repo (dots preserved: owner/my.repo stays my.repo)
 function parseGitUrl(url) {
   const match = url.match(/^(?:(?:https?|git|ssh):\/\/(?:git@)?github\.com\/|git@github\.com:)([^/]+)\/([^/]+?)(?:\.git)?\/?$/);
-  const identifier = /^[A-Za-z0-9_.-]+$/;
-  if (!match || !identifier.test(match[1]) || !identifier.test(match[2])) {
+  const isIdentifier = part => /^[A-Za-z0-9_.-]+$/.test(part)
+    && part !== '.' && part !== '..' && !part.startsWith('-');
+  if (!match || !isIdentifier(match[1]) || !isIdentifier(match[2])) {
     throw new Error(`Invalid GitHub repository URL: ${url}`);
   }
   return { owner: match[1], repo: match[2] };

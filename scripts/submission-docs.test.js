@@ -32,11 +32,14 @@ test('submission docs describe the issue, sign-in and approval steps', () => {
   }
 });
 
+const invalidRepositoryIds = ['.', '..', '-name'].flatMap(part => [`${part}/repo`, `owner/${part}`]);
+
 test('the submission bot rejects invalid repository inputs before cloning', () => {
   for (const url of [
     'https://github.com/invalid owner/repo',
     'https://github.com/owner/invalid repo',
     'https://not-github.com/github.com/owner/repo',
+    ...invalidRepositoryIds.map(id => `https://github.com/${id}`),
   ]) {
     const result = spawnSync(process.execPath, ['scripts/submit-bot.mjs', '--repository', url], {
       cwd: root,
@@ -47,4 +50,14 @@ test('the submission bot rejects invalid repository inputs before cloning', () =
     assert.match(result.stderr, /Invalid GitHub repository URL/, url);
     assert.doesNotMatch(result.stdout, /Cloning/, url);
   }
+});
+
+test('the CLI rejects invalid repository identifiers in shorthand and URLs', async () => {
+  const { parseGitUrl } = await import('../packages/cli/src/parse-git-url.js');
+  for (const id of invalidRepositoryIds) {
+    for (const target of [id, `https://github.com/${id}`]) {
+      assert.throws(() => parseGitUrl(target), /Unsupported Git repository URL or identifier/, target);
+    }
+  }
+  assert.deepEqual(parseGitUrl('https://github.com/owner/my.repo.git/'), { owner: 'owner', repo: 'my.repo' });
 });
