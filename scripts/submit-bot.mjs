@@ -1,7 +1,6 @@
-import { execSync } from 'child_process';
+import { execFileSync } from 'child_process';
 import * as fs from 'fs';
 import * as path from 'path';
-import { auditSkill, auditSkillAsync } from '../packages/core/dist/index.js';
 
 // Parse arguments: node scripts/submit-bot.mjs --repository <url>
 const args = process.argv.slice(2);
@@ -20,12 +19,17 @@ if (!repoUrl) {
 
 // Helper to parse owner/repo (dots preserved: owner/my.repo stays my.repo)
 function parseGitUrl(url) {
-  const match = url.match(/(?:github\.com[\/:])([^\/]+)\/([^\/]+?)(?:\.git)?\/?$/);
-  if (!match) throw new Error(`Invalid GitHub repository URL: ${url}`);
+  const match = url.match(/^(?:(?:https?|git|ssh):\/\/(?:git@)?github\.com\/|git@github\.com:)([^/]+)\/([^/]+?)(?:\.git)?\/?$/);
+  const isIdentifier = part => /^[A-Za-z0-9_.-]+$/.test(part)
+    && part !== '.' && part !== '..' && !part.startsWith('-');
+  if (!match || !isIdentifier(match[1]) || !isIdentifier(match[2])) {
+    throw new Error(`Invalid GitHub repository URL: ${url}`);
+  }
   return { owner: match[1], repo: match[2] };
 }
 
 const { owner: repoOwner, repo: repoName } = parseGitUrl(repoUrl);
+const { auditSkill, auditSkillAsync } = await import('../packages/core/dist/index.js');
 const author = repoOwner;
 console.log(`Processing submission for repository: ${repoUrl} by author: @${author}`);
 const tempDir = path.join(process.cwd(), 'temp-clone');
@@ -38,7 +42,7 @@ if (fs.existsSync(tempDir)) {
 // Clone target repository
 try {
   console.log(`Cloning ${repoUrl}...`);
-  execSync(`git clone --depth 1 "${repoUrl}" "${tempDir}"`, { stdio: 'inherit' });
+  execFileSync('git', ['clone', '--depth', '1', '--', repoUrl, tempDir], { stdio: 'inherit' });
 } catch (err) {
   console.error(`Failed to clone the repository ${repoUrl}:`, err);
   process.exit(1);
@@ -128,10 +132,11 @@ if (fresh.length === 0) {
   const branchName = `contrib-${slug}`;
   console.log('All submitted skills already exist with identical content.');
   try {
-    const openPrs = JSON.parse(execSync(`gh pr list --head "${branchName}" --json url number`).toString().trim());
+    const openPrs = JSON.parse(execFileSync('gh', ['pr', 'list', '--head', branchName, '--json', 'url,number']).toString().trim());
     if (openPrs && openPrs.length > 0) {
-      execSync(`gh pr comment ${openPrs[0].number} --body "Already exists: every skill in this submission matches the leaderboard byte-for-byte. Auto-closing."`);
-      execSync(`gh pr close ${openPrs[0].number}`);
+      const prNumber = String(openPrs[0].number);
+      execFileSync('gh', ['pr', 'comment', prNumber, '--body', 'Already exists: every skill in this submission matches the leaderboard byte-for-byte. Auto-closing.']);
+      execFileSync('gh', ['pr', 'close', prNumber]);
       console.log(`Closed already-up-to-date PR #${openPrs[0].number}.`);
     } else {
       console.log('No open PR to close. Nothing to do.');
@@ -162,38 +167,41 @@ for (const skill of validSkills) {
 
 // Re-run sync-skills.js to update packages/web data bundle
 console.log('Running sync-skills...');
-execSync('node scripts/sync-skills.js', { stdio: 'inherit' });
+execFileSync('node', ['scripts/sync-skills.js'], { stdio: 'inherit' });
 
 // Run CLI update-leaderboard
 console.log('Updating leaderboard...');
-execSync(`node packages/cli/dist/index.js update-leaderboard --target "skills/${slug}/*.md" --db leaderboard.json --readme README.md --author "${author}"`, { stdio: 'inherit' });
+execFileSync('node', [
+  'packages/cli/dist/index.js', 'update-leaderboard',
+  '--target', `skills/${slug}/*.md`, '--db', 'leaderboard.json', '--readme', 'README.md', '--author', author
+], { stdio: 'inherit' });
 
 // Git branching and PR creation
 const branchName = `contrib-${slug}`;
 try {
   // Configure bot git identity (ThanhNguyxnAgent, never github-actions[bot])
-  execSync('git config user.name "ThanhNguyxnAgent[bot]"');
-  execSync('git config user.email "296222857+thanhnguyxnagent[bot]@users.noreply.github.com"');
+  execFileSync('git', ['config', 'user.name', 'ThanhNguyxnAgent[bot]']);
+  execFileSync('git', ['config', 'user.email', '296222857+thanhnguyxnagent[bot]@users.noreply.github.com']);
 
   // Check if branch already exists locally/remotely to clean it up
   try {
-    execSync(`git branch -D ${branchName}`, { stdio: 'ignore' });
+    execFileSync('git', ['branch', '-D', branchName], { stdio: 'ignore' });
   } catch {}
 
   console.log(`Creating branch ${branchName}...`);
-  execSync(`git checkout -b ${branchName}`);
+  execFileSync('git', ['checkout', '-b', branchName]);
   
   console.log('Staging changes...');
-  execSync('git add skills/');
+  execFileSync('git', ['add', 'skills/']);
   
   console.log('Committing changes...');
-  execSync(`git commit -m "feat: add skills from repository ${repoOwner}/${repoName}"`);
+  execFileSync('git', ['commit', '-m', `feat: add skills from repository ${repoOwner}/${repoName}`]);
   
   console.log('Pushing branch (force)...');
-  execSync(`git push origin ${branchName} --force`);
+  execFileSync('git', ['push', 'origin', branchName, '--force']);
   
   // Check if PR already exists
-  const existingPrsStr = execSync(`gh pr list --head "${branchName}" --json url`).toString().trim();
+  const existingPrsStr = execFileSync('gh', ['pr', 'list', '--head', branchName, '--json', 'url']).toString().trim();
   const existingPrs = JSON.parse(existingPrsStr);
 
   // Create Pull Request body
@@ -227,7 +235,7 @@ try {
     console.log(`PR already exists: ${existingPrs[0].url}. Updating branch instead...`);
   } else {
     console.log('Creating Pull Request...');
-    const prUrl = execSync(`gh pr create --title ${JSON.stringify(prTitle)} --body-file "${prBodyFile}" --head "${branchName}" --base "main"`).toString().trim();
+    const prUrl = execFileSync('gh', ['pr', 'create', '--title', prTitle, '--body-file', prBodyFile, '--head', branchName, '--base', 'main']).toString().trim();
     console.log(`All done! PR created: ${prUrl}`);
   }
 
