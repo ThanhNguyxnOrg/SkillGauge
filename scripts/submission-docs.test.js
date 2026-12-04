@@ -1,4 +1,5 @@
 const assert = require('node:assert/strict');
+const { spawnSync } = require('node:child_process');
 const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
@@ -28,5 +29,22 @@ test('submission docs describe the issue, sign-in and approval steps', () => {
     assert.match(text, /submission-request/, file);
     assert.match(text, /GitHub issue|\[Submission\]/, file);
     assert.match(text, /signed in|sign(ed)?-in|GitHub account/i, file);
+  }
+});
+
+test('the submission bot rejects invalid repository inputs before cloning', () => {
+  for (const url of [
+    'https://github.com/invalid owner/repo',
+    'https://github.com/owner/invalid repo',
+    'https://not-github.com/github.com/owner/repo',
+  ]) {
+    const result = spawnSync(process.execPath, ['scripts/submit-bot.mjs', '--repository', url], {
+      cwd: root,
+      encoding: 'utf8',
+    });
+
+    assert.equal(result.status, 1, url);
+    assert.match(result.stderr, /Invalid GitHub repository URL/, url);
+    assert.doesNotMatch(result.stdout, /Cloning/, url);
   }
 });

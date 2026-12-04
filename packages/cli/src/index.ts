@@ -5,7 +5,7 @@ import { glob } from 'glob';
 import * as fs from 'fs';
 import * as path from 'path';
 import { getNormalizedHash } from './content-hash.cjs';
-import { execSync } from 'child_process';
+import { execFileSync } from 'child_process';
 import * as os from 'os';
 import { auditSkill, auditSkillAsync, auditPackage, VirtualFile, optimizeSkill, runDynamicTests, isDuplicateEntry, nearDupeWarnings, getRepositoryName as coreGetRepositoryName } from '@skillgauge/core';
 
@@ -27,22 +27,22 @@ function getRepositoryName(filePath: string): string {
 
 function parseGitUrl(url: string): { owner: string; repo: string } {
   const normalized = url.trim();
+  const identifier = /^[A-Za-z0-9_.-]+$/;
   if (!normalized.startsWith('http://') && !normalized.startsWith('https://') && !normalized.includes('@') && normalized.includes('/')) {
     const parts = normalized.split('/');
-    if (parts.length === 2) {
+    if (parts.length === 2 && parts.every(part => identifier.test(part))) {
       return { owner: parts[0], repo: parts[1] };
     }
   }
   const match = normalized.match(/(?:github\.com[\/:])([^\/]+)\/([^\/]+?)(?:\.git)?\/?$/);
-  if (!match) {
-    throw new Error(`Unsupported Git repository URL or identifier "${url}". Use "owner/repo" or a GitHub HTTPS/SSH URL.`);
+  if (match) {
+    const owner = match[1];
+    const repo = match[2].replace(/\.git$/, '');
+    if (identifier.test(owner) && identifier.test(repo)) {
+      return { owner, repo };
+    }
   }
-  return { owner: match[1], repo: match[2].replace(/\.git$/, '') };
-}
-
-function getGitCloneUrl(url: string): string {
-  const { owner, repo } = parseGitUrl(url);
-  return `https://github.com/${owner}/${repo}.git`;
+  throw new Error(`Unsupported Git repository URL or identifier "${url}". Use "owner/repo" or a GitHub HTTPS/SSH URL.`);
 }
 
 function isGitTarget(target: string): boolean {
@@ -58,7 +58,7 @@ function isGitTarget(target: string): boolean {
 
 function cloneRepository(url: string): { tempDir: string; repoName: string } {
   const { owner, repo } = parseGitUrl(url);
-  const cloneUrl = getGitCloneUrl(url);
+  const cloneUrl = `https://github.com/${owner}/${repo}.git`;
   const tempParent = path.join(os.tmpdir(), 'skillgauge-clones');
   
   if (!fs.existsSync(tempParent)) {
@@ -68,7 +68,7 @@ function cloneRepository(url: string): { tempDir: string; repoName: string } {
   const tempDir = path.join(tempParent, `${Date.now()}_${repo}`);
   
   try {
-    execSync(`git clone --depth 1 "${cloneUrl}" "${tempDir}"`, { stdio: 'ignore' });
+    execFileSync('git', ['clone', '--depth', '1', '--', cloneUrl, tempDir], { stdio: 'ignore' });
   } catch (err: any) {
     throw new Error(`Failed to clone git repository from ${cloneUrl}: ${err.message}`);
   }
