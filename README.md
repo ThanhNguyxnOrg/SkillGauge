@@ -51,7 +51,7 @@ The live ranking table is dynamically managed and updated on our web dashboard:
 | 29 | `secops-cases` | `google-skills` | 🟢 **Tier 1** | **88.328** | @thanhnguyxnagent[bot] |
 | 30 | `application-design-center-design-deploy` | `google-skills` | 🟢 **Tier 1** | **88.317** | @thanhnguyxnagent[bot] |
 
-*Showing top 30 of 630 skills — [view the full Live Leaderboard](https://thanhnguyxnorg.github.io/SkillGauge/).*
+*Showing top 30 of 650 skills — [view the full Live Leaderboard](https://thanhnguyxnorg.github.io/SkillGauge/).*
 
 <!-- LEADERBOARD_END -->
 
