@@ -46,8 +46,8 @@ This skill merges `glb-web-handoff`, `glb-animation-handoff`, `r3f-component-pla
 - "trigger animation on hover"
 - "idle and active states"
 - "smooth transition between"
-- "how should the React component look"
-- "what props should I expose"
+- "how must the React component look"
+- "what props must I expose"
 - "ref shape for the model"
 - "we use react-three-fiber"
 <!-- blendops:generated:end triggers -->

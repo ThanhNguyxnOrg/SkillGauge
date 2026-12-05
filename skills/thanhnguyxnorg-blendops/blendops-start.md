@@ -49,8 +49,8 @@ This skill merges `workflow-stage-router`, `blendops-help`, `plain-language-resp
 - "what's next"
 - "resume from here"
 - "next skill"
-- "What should I do next?"
-- "Which BlendOps skill should I use?"
+- "What must I do next?"
+- "Which BlendOps skill must I use?"
 - "Is this ready?"
 - "Can I run the runtime eval?"
 - "How do I package/install BlendOps?"
@@ -105,7 +105,7 @@ This skill must not install Blender, run Blender, configure a runtime bridge, mu
 ## Playbooks
 
 - [workflow-stage-router](references/workflow-stage-router.md) — Route to the earliest unmet stage from the artifact inventory.
-- [blendops-help](references/blendops-help.md) — Answer "what should I do next?" and explain the BlendOps lifecycle.
+- [blendops-help](references/blendops-help.md) — Answer "what must I do next?" and explain the BlendOps lifecycle.
 - [plain-language-response](references/plain-language-response.md) — Rewrite status and results for non-Blender users with truth states kept intact.
 
 ## Mode handling

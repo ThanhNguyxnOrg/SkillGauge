@@ -39,7 +39,7 @@ This skill merges `mobile-glb-budget`, `polycount-budget-checker` (v2.0.0). The 
 - "what's a good polycount for mobile"
 - "how big can the GLB be"
 - "will this load on iPhone"
-- "what should I aim for on a phone"
+- "what must I aim for on a phone"
 - "is the polycount okay"
 - "check triangle budget"
 - "what's blowing the budget"

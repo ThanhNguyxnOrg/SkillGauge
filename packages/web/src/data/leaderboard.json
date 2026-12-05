@@ -1117,6 +1117,15 @@
       "submittedAt": "2026-10-10T06:45:10.206Z"
     },
     {
+      "name": "socialmediascraper-api",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "c2bf66f22b36ea7d6281408f55fcfcc09da9bcefff439d404982e2f8d20179a3",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 84.63894039457449,
+      "submittedAt": "2026-12-05T12:51:13.362Z"
+    },
+    {
       "name": "developer-device-platform-basics",
       "repository": "google-skills",
       "hash": "a42d969c358619e1fd4cdc4424b0f4d5d94ca340bc8dd28521f45d2c36ab982a",
@@ -1828,6 +1837,15 @@
       "submittedAt": "2026-06-17T04:40:44.777Z"
     },
     {
+      "name": "social-media-comment-research",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "f7f4c5bd5492b49c2c1814d389361705dc403f7ea695b9376eb33cc91413d690",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 82.5635462278609,
+      "submittedAt": "2026-12-05T12:51:13.377Z"
+    },
+    {
       "name": "database-migrations",
       "repository": "ecc",
       "hash": "fc659b980da07c4c6709a25ca78e43ec287e35d8d378be96a8d37a536a098e24",
@@ -2233,6 +2251,24 @@
       "submittedAt": "2026-10-10T06:45:10.641Z"
     },
     {
+      "name": "tiktok-creator-shortlist",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "dc3b366ed62d6f640b538c3085fad302abbd19b364bdc978074a76f54a8d87a4",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 81.86492601425414,
+      "submittedAt": "2026-12-05T12:51:13.355Z"
+    },
+    {
+      "name": "social-media-transcript-research",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "7a6a0203409c2aab65447d45dc9ce2f421d862ac4861b6ff7c94dbd7d673b00f",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 81.81520432961152,
+      "submittedAt": "2026-12-05T12:51:13.364Z"
+    },
+    {
       "name": "documentation-and-adrs",
       "repository": "addyosmani-agent-skills",
       "hash": "df856c28c8ffc44219b839129f7438f08a1eb7bf21218c460e2cb4039e2061b6",
@@ -2240,6 +2276,24 @@
       "tier": "Tier 2",
       "overallScore": 81.81120632104926,
       "submittedAt": "2026-10-10T06:52:17.129Z"
+    },
+    {
+      "name": "threads-topic-research",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "ad183884665198177667ec3d54a24cabaa1e2e3f903dbeb562fdc2cd20c5d8af",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 81.77165038984413,
+      "submittedAt": "2026-12-05T12:51:13.358Z"
+    },
+    {
+      "name": "social-media-faq-research",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "08996b6d566145df3ee69d9153d561be332d3182178438afc7ce8109f3847f97",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 81.7661242055438,
+      "submittedAt": "2026-12-05T12:51:13.367Z"
     },
     {
       "name": "springboot-patterns",
@@ -2276,6 +2330,15 @@
       "tier": "Tier 2",
       "overallScore": 81.68710153939372,
       "submittedAt": "2026-06-17T04:40:47.327Z"
+    },
+    {
+      "name": "instagram-reels-audit",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "e4ebe65084253adfad16da1df1f59d1d43d4f6cdaf4e527cfa47e61a525d5216",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 81.65849388539718,
+      "submittedAt": "2026-12-05T12:51:13.390Z"
     },
     {
       "name": "stripe-directory",
@@ -2321,6 +2384,15 @@
       "tier": "Tier 2",
       "overallScore": 81.55143960220536,
       "submittedAt": "2026-06-17T04:40:50.863Z"
+    },
+    {
+      "name": "linkedin-company-research",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "7d508e5efd9b02711cd9b0286009b83d3a628486fba1595484b7278f44e1dd16",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 81.47742388784748,
+      "submittedAt": "2026-12-05T12:51:13.388Z"
     },
     {
       "name": "test-engineer",
@@ -2404,6 +2476,15 @@
       "submittedAt": "2026-10-10T06:52:16.777Z"
     },
     {
+      "name": "youtube-video-evidence-brief",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "b7b6502d51820ce68d759baba29cbbbf07d2ac5bd71eadaeb7cd8623d5ed7cc9",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 81.29226965966598,
+      "submittedAt": "2026-12-05T12:51:13.346Z"
+    },
+    {
       "name": "google-cloud-solution-multi-agent-security",
       "repository": "google-skills",
       "hash": "1b4cc3a8129b896669b0bfbc88b7bdbf76d70c1812f22ea7371877448b079b4a",
@@ -2465,6 +2546,15 @@
       "tier": "Tier 2",
       "overallScore": 81.21019960219266,
       "submittedAt": "2026-06-17T04:40:47.064Z"
+    },
+    {
+      "name": "facebook-ad-creative-research",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "2d8c072d3f54aa21e015b783eb8edefa6fd788da26e14e4abd9e46cbe557b03c",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 81.17433463479762,
+      "submittedAt": "2026-12-05T12:51:13.392Z"
     },
     {
       "name": "quarkus-security",
@@ -2548,6 +2638,15 @@
       "submittedAt": "2026-06-17T04:40:53.774Z"
     },
     {
+      "name": "youtube-sponsor-research",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "5f8c38c9faf14fdd258f79d8802e19431766f3d8f04f5cf50d4897d36670722e",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 81.05080830362843,
+      "submittedAt": "2026-12-05T12:51:13.348Z"
+    },
+    {
       "name": "kotlin-build-resolver",
       "repository": "ecc",
       "hash": "99f2090d110671179c355a91579661a4d3366769ef3632c193fd84fd427f3a28",
@@ -2573,6 +2672,15 @@
       "tier": "Tier 2",
       "overallScore": 80.96302413976571,
       "submittedAt": "2026-06-17T04:40:50.022Z"
+    },
+    {
+      "name": "tiktok-shop-product-research",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "6e1aa50a6fa6163dc73da42cc606b73aa5b0a7970bc2550ecb4c654a5204b94d",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 80.95703310107584,
+      "submittedAt": "2026-12-05T12:51:13.352Z"
     },
     {
       "name": "pytorch-build-resolver",
@@ -2609,6 +2717,15 @@
       "tier": "Tier 2",
       "overallScore": 80.90876227965491,
       "submittedAt": "2026-06-17T04:40:41.412Z"
+    },
+    {
+      "name": "pinterest-board-research",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "14727e4943d09bbe716a67c744ec2ada30d4f3126d1f86827432e9b34c79bd5f",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 80.89666833687973,
+      "submittedAt": "2026-12-05T12:51:13.386Z"
     },
     {
       "name": "rust-testing",
@@ -2692,6 +2809,15 @@
       "submittedAt": "2026-06-17T04:40:43.750Z"
     },
     {
+      "name": "x-brand-conversation-research",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "163b0e2efb82d3a86fa9699304de48223de3a1346efdbc248ace4dfa3cb528a4",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 80.6471308928268,
+      "submittedAt": "2026-12-05T12:51:13.350Z"
+    },
+    {
       "name": "code-explorer",
       "repository": "ecc",
       "hash": "9c77c2f832f6ec51e4eece6459ecb682f17248cb1b39ef506c9cb504ac80afc5",
@@ -2699,6 +2825,15 @@
       "tier": "Tier 2",
       "overallScore": 80.63716687254353,
       "submittedAt": "2026-06-17T04:40:52.592Z"
+    },
+    {
+      "name": "social-content-change-report",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "7adfc2ec0f889b647f3e5e413fb7fd895382837eb8083995b87c174db6c3fb18",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 80.60916565969973,
+      "submittedAt": "2026-12-05T12:51:13.382Z"
     },
     {
       "name": "cb-create-trigger",
@@ -2827,6 +2962,15 @@
       "submittedAt": "2026-10-10T06:45:12.458Z"
     },
     {
+      "name": "reddit-product-feedback",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "5250770a296fe584f80e088d1128ab1b0bef192e19d76f3df3c837bd676432e7",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 80.37616065225114,
+      "submittedAt": "2026-12-05T12:51:13.384Z"
+    },
+    {
       "name": "gan-style-harness",
       "repository": "ecc",
       "hash": "bb262f1d63f0c4ca80a73c913da6c1c7828bab418fd91858343322ae0d9c473c",
@@ -2897,6 +3041,24 @@
       "tier": "Tier 3",
       "overallScore": 80.2758905531393,
       "submittedAt": "2026-06-17T04:40:52.810Z"
+    },
+    {
+      "name": "social-media-campaign-report",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "0db92b344c94f3bf1592a51c9d84e5fbf2cf676256a3760d9c327c04df78953d",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 3",
+      "overallScore": 80.27467762257272,
+      "submittedAt": "2026-12-05T12:51:13.380Z"
+    },
+    {
+      "name": "social-media-competitor-research",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "7b204addd4cfe470bad317102dedde51afc2d15e032f945a3b0287f3c33bb5d4",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 3",
+      "overallScore": 80.27366368469751,
+      "submittedAt": "2026-12-05T12:51:13.374Z"
     },
     {
       "name": "team-agent-orchestration",
@@ -3169,6 +3331,15 @@
       "submittedAt": "2026-06-17T04:40:53.022Z"
     },
     {
+      "name": "social-media-creator-discovery",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "9e1cab33b4053fbdaccfb759585b4394347c7dd94e8f11b746f09ca971601448",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 3",
+      "overallScore": 79.7188583645644,
+      "submittedAt": "2026-12-05T12:51:13.369Z"
+    },
+    {
       "name": "google-cloud-waf-security",
       "repository": "google-skills",
       "hash": "1f4305c7284fdcd8ad82a07b1bc8b2b0da3d0241c827b661b3242de7a131ede9",
@@ -3230,6 +3401,15 @@
       "tier": "Tier 3",
       "overallScore": 79.58695331038464,
       "submittedAt": "2026-06-17T04:40:45.493Z"
+    },
+    {
+      "name": "social-media-content-brief",
+      "repository": "aistudio12-socialmediascraper-skills",
+      "hash": "5240e16394543b2a0052c6cb4a936d36fdf7aa79a7a9d37ffeaebbde1754bb82",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 3",
+      "overallScore": 79.5738360055108,
+      "submittedAt": "2026-12-05T12:51:13.372Z"
     },
     {
       "name": "google-cloud-solution-agentic-analytics-spark-knowledge-catalog",

@@ -667,6 +667,15 @@
       "submittedAt": "2026-06-17T04:40:48.111Z"
     },
     {
+      "name": "blendops-connect-blender",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "48ccdd79e3bd511568c6feeff2845847b2243c5ab501de8ba2a8a96dc6ff5c83",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 86.34555368144132,
+      "submittedAt": "2026-12-05T13:19:04.909Z"
+    },
+    {
       "name": "prompt-optimizer",
       "repository": "ecc",
       "hash": "9d2b1bf7114d88e412e0f53b91bf1f578603fc82d1db1341f46338fa93130adc",
@@ -937,6 +946,15 @@
       "submittedAt": "2026-06-17T04:40:47.910Z"
     },
     {
+      "name": "blendops-final-check",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "7e5acf39910dbb4d40977dd5e9d6cb891e27973256f4e7339a4131a37ed19d6d",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 85.38678419055672,
+      "submittedAt": "2026-12-05T13:19:04.882Z"
+    },
+    {
       "name": "spec-driven-development",
       "repository": "addyosmani-agent-skills",
       "hash": "516f93fae2b6727b95c2398ecfa40523a9561d454feb2d12c608f1efd3bdf664",
@@ -964,6 +982,15 @@
       "submittedAt": "2026-06-17T04:40:48.742Z"
     },
     {
+      "name": "blendops-assets",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "fb3062375d043ec051dffd84da94c85e58beb119fa69bf7570ec3a803b80587d",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 85.31447501784388,
+      "submittedAt": "2026-12-05T13:19:04.951Z"
+    },
+    {
       "name": "opensource-sanitizer",
       "repository": "ecc",
       "hash": "f385a0261e57c53a9b4d8ce0dc040e9f0a8ea6773896ca4cea4659bf6fb84a9d",
@@ -971,6 +998,15 @@
       "tier": "Tier 2",
       "overallScore": 85.25963979105538,
       "submittedAt": "2026-06-17T04:40:44.415Z"
+    },
+    {
+      "name": "blendops-done-criteria",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "aa49aa1ef669aea5e6eae19fc559aa0900764d44a4e22d6c6df14dab6e23cf51",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 85.24475683232549,
+      "submittedAt": "2026-12-05T13:19:04.894Z"
     },
     {
       "name": "inherit-legacy-style",
@@ -1027,6 +1063,24 @@
       "submittedAt": "2026-06-17T04:40:51.691Z"
     },
     {
+      "name": "blendops-product-shot",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "8e40c1ebc98918b39f7608643637ef4cc21ee3b9174a1dd1cd5ca4d58aa1bb2d",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 84.93367864966577,
+      "submittedAt": "2026-12-05T13:19:04.829Z"
+    },
+    {
+      "name": "blendops-fix-problems",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "1a28eb35c6c270fc197b15ebd7a94e19497b19a4f149efec4e8fd6b7f8226a9f",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 84.91089799329362,
+      "submittedAt": "2026-12-05T13:19:04.874Z"
+    },
+    {
       "name": "retrieving-developer-knowledge",
       "repository": "google-skills",
       "hash": "a71a1d7ad6acc9bed954301f50fb0c9faf7d27537705fde9fd20cabd63357408",
@@ -1081,6 +1135,15 @@
       "submittedAt": "2026-06-17T04:40:39.764Z"
     },
     {
+      "name": "blendops-glb-web-handoff",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "55716ce787662e1ebd99cbe911c81b9799763f373bf166a24d7d4872cd36e1cc",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 84.69706571613919,
+      "submittedAt": "2026-12-05T13:19:04.858Z"
+    },
+    {
       "name": "prisma-patterns",
       "repository": "ecc",
       "hash": "c7f651d4c182b254c2efe00e8680a21728aaa96f02a240ca2e0fd4e51078b302",
@@ -1133,6 +1196,15 @@
       "tier": "Tier 2",
       "overallScore": 84.63158235781275,
       "submittedAt": "2026-10-10T06:45:11.855Z"
+    },
+    {
+      "name": "blendops-glb-budget",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "bf8842cb01426ae5a8555b13b6d6a11c799346110429d1f47cb0eed7cbf79cfe",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 84.62672974375602,
+      "submittedAt": "2026-12-05T13:19:04.866Z"
     },
     {
       "name": "hexagonal-architecture",
@@ -1198,6 +1270,15 @@
       "submittedAt": "2026-06-17T04:40:44.085Z"
     },
     {
+      "name": "blendops-lighting-materials",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "d0c17c9e883cd2b41f2b204c806bbaad2f39fa3f0c98ee3b43885b063dbc8316",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 84.38140914192192,
+      "submittedAt": "2026-12-05T13:19:04.850Z"
+    },
+    {
       "name": "returns-reverse-logistics",
       "repository": "ecc",
       "hash": "c498c09c822b5aee4f98f028876b4d9e45754cb79d042021be59dc4f3d761e65",
@@ -1223,6 +1304,15 @@
       "tier": "Tier 2",
       "overallScore": 84.3171227131744,
       "submittedAt": "2026-10-10T06:52:16.543Z"
+    },
+    {
+      "name": "blendops-start",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "dc2e075dd3c132ebc503fcb365f2dc1dee441938e2427e7e78230898992d7cbe",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 84.3139209648801,
+      "submittedAt": "2026-12-05T13:19:04.797Z"
     },
     {
       "name": "google-cloud-filestore-nfs-browser",
@@ -1261,6 +1351,15 @@
       "submittedAt": "2026-06-17T04:40:42.533Z"
     },
     {
+      "name": "blendops-render-settings",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "5e05275ce34e130c9a909b1a14167a2c55e4c96142b61ccb2f6d473f06712764",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 84.17137075202288,
+      "submittedAt": "2026-12-05T13:19:04.818Z"
+    },
+    {
       "name": "security-auditor",
       "repository": "addyosmani-agent-skills",
       "hash": "97ee27bfae5a070bbf194ec0b32630ed4c84c690309590654737c0543aab0401",
@@ -1288,6 +1387,15 @@
       "submittedAt": "2026-10-10T06:52:16.997Z"
     },
     {
+      "name": "blendops-build",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "f2c132fbd2775ce5abf74789adebc028241a5457fd4fe2d40981bd449cdfa059",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 84.14403827679618,
+      "submittedAt": "2026-12-05T13:19:04.932Z"
+    },
+    {
       "name": "ai-regression-testing",
       "repository": "ecc",
       "hash": "7b2984fce11c383fab8934bed58b278de212bad950fdf4c24ed92480613741cb",
@@ -1313,6 +1421,15 @@
       "tier": "Tier 2",
       "overallScore": 84.0354614682709,
       "submittedAt": "2026-06-17T04:40:44.874Z"
+    },
+    {
+      "name": "blendops-brief",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "38d9d6c171ba88f28a959f51dc9348d6466114896e92badc3bf7bfbf2b37d95c",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 83.96049636465396,
+      "submittedAt": "2026-12-05T13:19:04.942Z"
     },
     {
       "name": "agent-platform-migrate-from-ai-studio",
@@ -1394,6 +1511,15 @@
       "tier": "Tier 2",
       "overallScore": 83.73886775333861,
       "submittedAt": "2026-06-17T04:40:51.900Z"
+    },
+    {
+      "name": "blendops-look-check",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "63adcb0d9495c52cbdcac948110e5988b63f11f55d74696f9a05dbee3dde4ce6",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 83.68305043595839,
+      "submittedAt": "2026-12-05T13:19:04.841Z"
     },
     {
       "name": "google-cloud-storage-bucket-architect",
@@ -1495,6 +1621,15 @@
       "submittedAt": "2026-06-17T04:40:41.327Z"
     },
     {
+      "name": "blendops-camera",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "3f40981b1f7e990248c4685c28679661987ec346f753e197e0905ff3770ca3e0",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 83.43789470923458,
+      "submittedAt": "2026-12-05T13:19:04.924Z"
+    },
+    {
       "name": "agent-evaluator",
       "repository": "ecc",
       "hash": "21456b7d097f8c07218637e16127a8f4100b9ae7e40864b490986e6175ca254f",
@@ -1529,6 +1664,15 @@
       "tier": "Tier 2",
       "overallScore": 83.41406260202693,
       "submittedAt": "2026-06-17T04:40:53.699Z"
+    },
+    {
+      "name": "blendops-scene-plan",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "2541ee22c584166529f43004503c028199dfcad735cd7881dd03b297fa9e2024",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 83.39345683234215,
+      "submittedAt": "2026-12-05T13:19:04.806Z"
     },
     {
       "name": "deployment-patterns",
@@ -1718,6 +1862,15 @@
       "tier": "Tier 2",
       "overallScore": 82.9333867683639,
       "submittedAt": "2026-06-17T04:40:53.129Z"
+    },
+    {
+      "name": "thanhnguyxnorg-blendops",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "7c86f70a46d20bb13be217101a73e2031bd23c23d6d167b7ea90672f8ac59f71",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 82.91672767848726,
+      "submittedAt": "2026-12-05T13:19:04.781Z"
     },
     {
       "name": "stripe-projects",
@@ -2881,6 +3034,15 @@
       "submittedAt": "2026-10-10T06:45:09.436Z"
     },
     {
+      "name": "blendops-claude-desktop-router",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "a0f2688e13676dd48310e0319c4633b35db0b0a1b83a6f823dae7e73e7c64734",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 80.46060222513496,
+      "submittedAt": "2026-12-05T13:19:04.914Z"
+    },
+    {
       "name": "motion-ui",
       "repository": "ecc",
       "hash": "ad016d8535903b1da5c06e5db5cea3737f48849f585e5823af65b86cbbd680d2",
@@ -3275,6 +3437,15 @@
       "tier": "Tier 3",
       "overallScore": 79.85886493736275,
       "submittedAt": "2026-06-17T04:40:45.826Z"
+    },
+    {
+      "name": "blendops",
+      "repository": "thanhnguyxnorg-blendops",
+      "hash": "e8abd8b43a5a7a8c7407996cce17fdbc2e430fbbbbcdbe59d52e14ea2ec91216",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 3",
+      "overallScore": 79.84974204473419,
+      "submittedAt": "2026-12-05T13:19:04.785Z"
     },
     {
       "name": "gke-ai-troubleshooting-node-unresponsive-timeout",

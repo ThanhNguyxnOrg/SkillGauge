@@ -24,7 +24,7 @@ This skill merges `asset-discovery`, `asset-license-checker`, `asset-style-check
 - An asset's license must be cleared before use.
 - Assets must match the brief's style.
 - A needed asset is missing and needs a fallback.
-- Assets should be organized for reuse.
+- Assets must be organized for reuse.
 
 ## When not to use
 <!-- blendops:generated:start exclusions -->
@@ -55,7 +55,7 @@ This skill merges `asset-discovery`, `asset-license-checker`, `asset-style-check
 - "scaled-down asset"
 - "organize the assets"
 - "asset library structure"
-- "where should assets go"
+- "where must assets go"
 - "name our assets"
 <!-- blendops:generated:end triggers -->
 

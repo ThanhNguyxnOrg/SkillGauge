@@ -52,7 +52,7 @@ This skill merges `pre-handoff-verification`, `scene-readiness`, `render-export-
 - "Did the render produce?"
 - "Can I claim the GLB exists?"
 - "Verify export evidence."
-- "What artifact status should this have?"
+- "What artifact status must this have?"
 - "Summarize preview/render/GLB evidence."
 - "summarize the render"
 - "write up the export evidence"

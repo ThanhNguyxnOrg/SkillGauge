@@ -42,7 +42,7 @@ This skill merges `runtime-readiness`, `runtime-setup`, `runtime-path-picker`, `
 - "what are the Blender runtime setup boundaries"
 - "prepare Official Blender Lab MCP setup prerequisites"
 - "runtime prerequisites and version minimums"
-- "which MCP should I use"
+- "which MCP must I use"
 - "Lab MCP or mcp-for-blender"
 - "Path 1 or Path 2"
 - "CLI vs MCP"

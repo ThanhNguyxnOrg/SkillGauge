@@ -41,7 +41,7 @@ This skill merges `recipe-fit-assessor`, `intent-to-3d-brief-writer`, `blender-b
 
 ## Trigger phrases
 <!-- blendops:generated:start triggers -->
-- "what recipe should I use"
+- "what recipe must I use"
 - "does product hero fit"
 - "closest workflow for X"
 - "which pack"

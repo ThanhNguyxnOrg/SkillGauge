@@ -46,7 +46,7 @@ This skill merges `camera-composition`, `composition-quality-checker`, `resoluti
 - "subject feels off-center"
 - "too much negative space"
 - "what resolution"
-- "how big should the render be"
+- "how big must the render be"
 - "16:9 or square"
 <!-- blendops:generated:end triggers -->
 
