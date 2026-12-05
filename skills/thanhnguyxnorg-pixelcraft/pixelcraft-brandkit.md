@@ -78,7 +78,7 @@ Use `references/layouts.md` for `3×3`, `2×3`, `2×2`, `1×3`, `4×2`, custom l
 
 ### 5. Visual mode, Wide-Gamut Screen <-> Print color master, and production exports
 
-Select the mode in `references/visual-modes.md` based on strategy rather than fashion. Keep one dominant palette: base color, primary accent, optional secondary accent, and neutrals. Accents repeat across panels; no random rainbow; no default purple-blue AI glow unless genuinely justified.
+Select the mode in `references/visual-modes.md` based on strategy rather than fashion. Keep one dominant palette: base color, primary accent, optional secondary accent, and neutrals. Accents repeat across panels; no random rainbow; no default purple-blue AI glow unless genuinely ified.
 
 For production handoff:
 - Define a **Wide-Gamut Color Master Table** across **OKLCH / sRGB**, **Display P3 (with explicit sRGB gamut-mapped fallback)**, and **CMYK (`100% K` `C0 M0 Y0 K100` body black, `TAC <= 300%` coated / `<= 240%` uncoated)** + Spot `Pantone`—**never auto-convert vibrant RGB/P3 neons into muddy 4-plate CMYK** or blindly clip P3 values into sRGB.

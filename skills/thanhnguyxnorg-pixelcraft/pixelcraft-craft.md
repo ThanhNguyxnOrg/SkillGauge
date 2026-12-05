@@ -22,7 +22,7 @@ Craft is controlled decision-making under constraints. Apply the committed direc
 ## Operating rules
 
 1. Translate the committed `.pixelcraft/direction.md` contract and `.pixelcraft/tokens.json` into a small set of repeatable decisions. If every component is special, nothing is.
-2. Use semantic roles rather than raw values: surface/ink/accent/state/data; display/body/ui/caption/data type (`≤ 2` font families + `1` mono unless brief-justified; `45–75ch` reading measure); spacing rhythm; motion intent.
+2. Use semantic roles rather than raw values: surface/ink/accent/state/data; display/body/ui/caption/data type (`≤ 2` font families + `1` mono unless brief-ified; `45–75ch` reading measure); spacing rhythm; motion intent.
 3. Preserve existing project tokens and component conventions unless explicitly asked to redesign them.
 4. Test choices against real content: long and short strings, empty/error/loading states, dark/light themes, text scaling, RTL/script coverage, and the actual input modality.
 5. Let mode control intensity. Operate prioritizes scanability and consistency; Persuade/Experience can carry stronger composition and imagery; Communicate must survive constrained renderers.
@@ -52,7 +52,7 @@ Execute the committed Containment Mode from `.pixelcraft/direction.md` across st
 | Use crisp critically-damped easing (`ζ ≥ 0.85`) or brisk `ease-out` on utilitarian buttons, menus, and dialogs | Bounce or elastic overshoot easing (`animate-bounce`, overshoot `cubic-bezier`) on operational controls | `references/motion.md` |
 | Reserve live pulsing indicators strictly for verified active telemetry (live stream, WebSocket, recording) paired with accessible status text | Decorative pulsing dots (`animate-ping`) on static badges, version pills, or launch banners | `references/motion.md` |
 | Cap translucency at `1–2` functional foreground chrome layers over rich media, paired with solid `prefers-reduced-transparency` fallback | `backdrop-blur` overload (`>= 4` glass panels per view) or cargo-cult glassmorphism without layered context | `references/color.md` |
-| Set body prose ragged-end (`text-align: start`)—or enable `hyphens: auto` with valid `lang`—and use natural sentence case (`<= 4` words max for tracked uppercase metadata) | Justified prose without `hyphens: auto` (creating whitespace rivers) or all-caps body paragraphs | `references/typography.md` |
+| Set body prose ragged-end (`text-align: start`)—or enable `hyphens: auto` with valid `lang`—and use natural sentence case (`<= 4` words max for tracked uppercase metadata) | ified prose without `hyphens: auto` (creating whitespace rivers) or all-caps body paragraphs | `references/typography.md` |
 | Let heading scale, weight, and spacing announce sections, and write direct prose using periods, commas, colons, or structured lists | Eyebrow label spam (`>40%` of sections), `"Stop X. Start Y."` antithesis copy, or heavy em-dash overuse (`>= 4` in short UI copy) | `references/typography.md` |
 | Pair AI/assisted controls with concrete capability verbs (`Summarize diff`, `Generate SQL`) and a domain-coherent icon from the unified icon system | Sparkle AI icon clichés (`✨`), emoji-as-icons, untouched starter zinc skins, or ambient purple-pink mesh/border-beam glows | `references/imagery-icons.md` |
 
@@ -60,7 +60,7 @@ Execute the committed Containment Mode from `.pixelcraft/direction.md` across st
 
 - [ ] First fixation point and 5-second scan path are established by scale, position, spacing, and contrast (`≤ 2` font families + `1` mono; `45–75ch` prose measure; deliberate color restraint).
 - [ ] Committed Containment Mode (`1–5`) executed cleanly across the target stack: zero card-in-card nesting, zero boxed static prose/KPIs, and zero adjacent sections sharing the same container archetype.
-- [ ] All positive-paired neo-slop refusals honored: zero ghost-card double-framing, zero utilitarian bounce/elastic overshoot, zero decorative pulsing dots, `<= 2` `backdrop-blur` layers per view, zero unhyphenated justified or all-caps prose, `<= 40%` section eyebrows, zero sparkle AI icon clichés, and zero heavy em-dash chains.
+- [ ] All positive-paired neo-slop refusals honored: zero ghost-card double-framing, zero utilitarian bounce/elastic overshoot, zero decorative pulsing dots, `<= 2` `backdrop-blur` layers per view, zero unhyphenated ified or all-caps prose, `<= 40%` section eyebrows, zero sparkle AI icon clichés, and zero heavy em-dash chains.
 - [ ] Exactly one subject-derived signature element carries expression; surrounding chrome and unified icon stroke/corner language stay quiet for the mode.
 - [ ] All color, type, spacing, elevation, and motion decisions map to semantic roles/tokens—zero untouched starter defaults or arbitrary raw-value sprawl.
 - [ ] Invisible Craft `B1–B6` verified: Delight-Impact timing, spinner anti-flicker & `data-instant` tooltips; optical centroids & concentric radii; press compression, subtle exits, interruptible Gesture Physics & flicker-free 3-state theme switching; dark elevation, hue-tinted shadow-rings, anti-banding grain & `1px` `10%` inset media outlines; hit-slop, Safe Triangle & pointer capture; tabular numerals, stable interactive weights & true punctuation.

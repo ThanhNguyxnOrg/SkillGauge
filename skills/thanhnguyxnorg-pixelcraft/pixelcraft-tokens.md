@@ -27,7 +27,7 @@ Tokens are design decisions in portable form. They encode hierarchy and semantic
 2. **Semantic** — intent: `color.surface`, `color.ink.muted`, `color.action.primary`, `space.control.inline`, `motion.feedback.fast`. Product logic consumes these.
 3. **Component** — scoped overrides only when a component truly needs them: `component.button.primary.background`. Do not duplicate every semantic token.
 
-Consumers should use the highest meaningful tier. Component code should almost never consume primitives directly.
+Consumers must use the highest meaningful tier. Component code must almost never consume primitives directly.
 
 ## Authoring rules
 
@@ -38,7 +38,7 @@ Consumers should use the highest meaningful tier. Component code should almost n
 - Include state roles: hover, active, focus, selected, disabled, destructive, success, warning, info.
 - Include density-aware spacing only when the product actually supports density modes; otherwise prefer one coherent rhythm.
 - Tokenize motion intent (`duration.feedback-fast`, `easing.standard`) rather than implementation property names.
-- Keep platform units out of semantic meaning. Exporters translate dimension units; `px` in DTCG input does not mean every platform should use pixels conceptually.
+- Keep platform units out of semantic meaning. Exporters translate dimension units; `px` in DTCG input does not mean every platform must use pixels conceptually.
 - **Ban Tailwind arbitrary-value sprawl:** never scatter magic literals like `bg-[#1f2937]`, `text-[#64748b]`, `p-[13px]`, or `rounded-[14px]` across components—promote recurring values into semantic tokens exposed via CSS custom properties / Tailwind `@theme`.
 - **Ban untouched `shadcn/ui` default `:root` zinc tokens:** treat starter-kit CSS variables as a schema scaffold, not a finished palette; author surface, ink, border, accent, radius, and type tokens from the committed direction card unless the existing brownfield app explicitly locks the zinc theme.
 

@@ -21,37 +21,37 @@ The live ranking table is dynamically managed and updated on our web dashboard:
 | Rank 🏆 | Skill Name 📦 | Repository 🏠 | Tier 🏷️ | Score ⭐️ | Author 👤 |
 | --- | --- | --- | --- | --- | --- |
 | 🏆 1 | `windows-desktop-e2e` | `ecc` | 🟢 **Tier 1** | **92.893** | @ThanhNguyxn |
-| 🥈 2 | `flutter-reviewer` | `ecc` | 🟢 **Tier 1** | **92.294** | @ThanhNguyxn |
-| 🥉 3 | `intent-driven-development` | `ecc` | 🟢 **Tier 1** | **91.398** | @ThanhNguyxn |
-| 4 | `code-reviewer` | `ecc` | 🟢 **Tier 1** | **91.365** | @ThanhNguyxn |
-| 5 | `flutter-dart-code-review` | `ecc` | 🟢 **Tier 1** | **91.364** | @ThanhNguyxn |
-| 6 | `spec-miner` | `ecc` | 🟢 **Tier 1** | **91.255** | @ThanhNguyxn |
-| 7 | `code-review-and-quality` | `addyosmani-agent-skills` | 🟢 **Tier 1** | **91.108** | @thanhnguyxnagent[bot] |
-| 8 | `google-cloud-solution-guided-gke-ai-migration` | `google-skills` | 🟢 **Tier 1** | **91.033** | @thanhnguyxnagent[bot] |
-| 9 | `turnstile-spin` | `cloudflare-skills` | 🟢 **Tier 1** | **90.939** | @thanhnguyxnagent[bot] |
-| 10 | `typescript-reviewer` | `ecc` | 🟢 **Tier 1** | **90.462** | @ThanhNguyxn |
-| 11 | `vue-reviewer` | `ecc` | 🟢 **Tier 1** | **90.423** | @ThanhNguyxn |
-| 12 | `observability-and-instrumentation` | `addyosmani-agent-skills` | 🟢 **Tier 1** | **90.212** | @thanhnguyxnagent[bot] |
-| 13 | `gke-compute-classes` | `google-skills` | 🟢 **Tier 1** | **90.052** | @thanhnguyxnagent[bot] |
-| 14 | `mle-workflow` | `ecc` | 🟢 **Tier 1** | **89.776** | @ThanhNguyxn |
-| 15 | `agent-platform-troubleshooting` | `google-skills` | 🟢 **Tier 1** | **89.669** | @thanhnguyxnagent[bot] |
-| 16 | `csharp-reviewer` | `ecc` | 🟢 **Tier 1** | **89.634** | @ThanhNguyxn |
-| 17 | `git-workflow-and-versioning` | `addyosmani-agent-skills` | 🟢 **Tier 1** | **89.549** | @thanhnguyxnagent[bot] |
-| 18 | `writing-skills` | `superpowers` | 🟢 **Tier 1** | **89.525** | @ThanhNguyxn |
-| 19 | `gke-workload-troubleshooting` | `google-skills` | 🟢 **Tier 1** | **89.384** | @thanhnguyxnagent[bot] |
-| 20 | `doubt-driven-development` | `addyosmani-agent-skills` | 🟢 **Tier 1** | **89.277** | @thanhnguyxnagent[bot] |
-| 21 | `security-and-hardening` | `addyosmani-agent-skills` | 🟢 **Tier 1** | **89.196** | @thanhnguyxnagent[bot] |
-| 22 | `network-troubleshooter` | `ecc` | 🟢 **Tier 1** | **89.181** | @ThanhNguyxn |
-| 23 | `production-audit` | `ecc` | 🟢 **Tier 1** | **89.066** | @ThanhNguyxn |
-| 24 | `cloudflare` | `cloudflare-skills` | 🟢 **Tier 1** | **88.943** | @thanhnguyxnagent[bot] |
-| 25 | `google-ads-api-mcp-setup` | `google-skills` | 🟢 **Tier 1** | **88.814** | @thanhnguyxnagent[bot] |
-| 26 | `autonomous-loops` | `ecc` | 🟢 **Tier 1** | **88.733** | @ThanhNguyxn |
-| 27 | `secops-detection-engineering` | `google-skills` | 🟢 **Tier 1** | **88.556** | @thanhnguyxnagent[bot] |
-| 28 | `google-cloud-solution-n-tier-serverless-web-app` | `google-skills` | 🟢 **Tier 1** | **88.437** | @thanhnguyxnagent[bot] |
-| 29 | `secops-cases` | `google-skills` | 🟢 **Tier 1** | **88.328** | @thanhnguyxnagent[bot] |
-| 30 | `application-design-center-design-deploy` | `google-skills` | 🟢 **Tier 1** | **88.317** | @thanhnguyxnagent[bot] |
+| 🥈 2 | `pixelcraft` | `thanhnguyxnorg-pixelcraft` | 🟢 **Tier 1** | **92.663** | @thanhnguyxnagent[bot] |
+| 🥉 3 | `flutter-reviewer` | `ecc` | 🟢 **Tier 1** | **92.294** | @ThanhNguyxn |
+| 4 | `pixelcraft-chat-ui` | `thanhnguyxnorg-pixelcraft` | 🟢 **Tier 1** | **91.665** | @thanhnguyxnagent[bot] |
+| 5 | `intent-driven-development` | `ecc` | 🟢 **Tier 1** | **91.398** | @ThanhNguyxn |
+| 6 | `code-reviewer` | `ecc` | 🟢 **Tier 1** | **91.365** | @ThanhNguyxn |
+| 7 | `flutter-dart-code-review` | `ecc` | 🟢 **Tier 1** | **91.364** | @ThanhNguyxn |
+| 8 | `spec-miner` | `ecc` | 🟢 **Tier 1** | **91.255** | @ThanhNguyxn |
+| 9 | `code-review-and-quality` | `addyosmani-agent-skills` | 🟢 **Tier 1** | **91.108** | @thanhnguyxnagent[bot] |
+| 10 | `google-cloud-solution-guided-gke-ai-migration` | `google-skills` | 🟢 **Tier 1** | **91.033** | @thanhnguyxnagent[bot] |
+| 11 | `turnstile-spin` | `cloudflare-skills` | 🟢 **Tier 1** | **90.939** | @thanhnguyxnagent[bot] |
+| 12 | `typescript-reviewer` | `ecc` | 🟢 **Tier 1** | **90.462** | @ThanhNguyxn |
+| 13 | `vue-reviewer` | `ecc` | 🟢 **Tier 1** | **90.423** | @ThanhNguyxn |
+| 14 | `observability-and-instrumentation` | `addyosmani-agent-skills` | 🟢 **Tier 1** | **90.212** | @thanhnguyxnagent[bot] |
+| 15 | `pixelcraft-review` | `thanhnguyxnorg-pixelcraft` | 🟢 **Tier 1** | **90.084** | @thanhnguyxnagent[bot] |
+| 16 | `gke-compute-classes` | `google-skills` | 🟢 **Tier 1** | **90.052** | @thanhnguyxnagent[bot] |
+| 17 | `mle-workflow` | `ecc` | 🟢 **Tier 1** | **89.776** | @ThanhNguyxn |
+| 18 | `agent-platform-troubleshooting` | `google-skills` | 🟢 **Tier 1** | **89.669** | @thanhnguyxnagent[bot] |
+| 19 | `csharp-reviewer` | `ecc` | 🟢 **Tier 1** | **89.634** | @ThanhNguyxn |
+| 20 | `git-workflow-and-versioning` | `addyosmani-agent-skills` | 🟢 **Tier 1** | **89.549** | @thanhnguyxnagent[bot] |
+| 21 | `writing-skills` | `superpowers` | 🟢 **Tier 1** | **89.525** | @ThanhNguyxn |
+| 22 | `pixelcraft-web` | `thanhnguyxnorg-pixelcraft` | 🟢 **Tier 1** | **89.445** | @thanhnguyxnagent[bot] |
+| 23 | `gke-workload-troubleshooting` | `google-skills` | 🟢 **Tier 1** | **89.384** | @thanhnguyxnagent[bot] |
+| 24 | `pixelcraft-desktop` | `thanhnguyxnorg-pixelcraft` | 🟢 **Tier 1** | **89.373** | @thanhnguyxnagent[bot] |
+| 25 | `doubt-driven-development` | `addyosmani-agent-skills` | 🟢 **Tier 1** | **89.277** | @thanhnguyxnagent[bot] |
+| 26 | `security-and-hardening` | `addyosmani-agent-skills` | 🟢 **Tier 1** | **89.196** | @thanhnguyxnagent[bot] |
+| 27 | `network-troubleshooter` | `ecc` | 🟢 **Tier 1** | **89.181** | @ThanhNguyxn |
+| 28 | `production-audit` | `ecc` | 🟢 **Tier 1** | **89.066** | @ThanhNguyxn |
+| 29 | `cloudflare` | `cloudflare-skills` | 🟢 **Tier 1** | **88.943** | @thanhnguyxnagent[bot] |
+| 30 | `google-ads-api-mcp-setup` | `google-skills` | 🟢 **Tier 1** | **88.814** | @thanhnguyxnagent[bot] |
 
-*Showing top 30 of 669 skills — [view the full Live Leaderboard](https://thanhnguyxnorg.github.io/SkillGauge/).*
+*Showing top 30 of 695 skills — [view the full Live Leaderboard](https://thanhnguyxnorg.github.io/SkillGauge/).*
 
 <!-- LEADERBOARD_END -->
 

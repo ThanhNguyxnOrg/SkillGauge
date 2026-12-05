@@ -16,7 +16,7 @@ UX precedes styling. Establish user intent, task sequence, state coverage, and r
 - Read [references/cognitive-walkthrough.md](references/cognitive-walkthrough.md) when judging first-use learnability or step-by-step task completion.
 - Read [references/usability-testing.md](references/usability-testing.md) when behavioral uncertainty requires real-user evidence rather than inspection.
 - Read [references/state-matrix.md](references/state-matrix.md) whenever data, network, permission, input, or async behavior exists.
-- Read [references/forms.md](references/forms.md) for labels (explicit required `*` + `(optional)` markers), disclosure for uncommon optional fields, checkbox/radio rules, inline phone justification, adaptive cause-specific validation, never pre-disabling Submit, input preservation, autofill, paste, mobile keyboards, passkeys, and cross-platform `IME` composition guards.
+- Read [references/forms.md](references/forms.md) for labels (explicit required `*` + `(optional)` markers), disclosure for uncommon optional fields, checkbox/radio rules, inline phone ification, adaptive cause-specific validation, never pre-disabling Submit, input preservation, autofill, paste, mobile keyboards, passkeys, and cross-platform `IME` composition guards.
 - Read [references/feedback-performance.md](references/feedback-performance.md) for response-time limits, peak-end inline `✓` confirmation, rage-click prevention, toast timer pausing/hover bridging, structured confirmation pages, undo/destructive behavior, loading strategy, and perceived performance.
 - Read [references/i18n.md](references/i18n.md) before layout/copy for `+30–40%` prose vs `+50–100%` short-label expansion, `Unicode NFC` & stacked-diacritic glyph coverage, `IME` safety, explicit/OS locale detection (never IP/GPS), non-translatable protection (`translate="no"`), RTL, and ICU/MF2 plurals.
 - Read [references/locale-test-matrix.md](references/locale-test-matrix.md) when selecting concrete locales, scripts, fixtures, and rendering evidence for international verification.
@@ -38,7 +38,7 @@ UX precedes styling. Establish user intent, task sequence, state coverage, and r
 ## Non-negotiable checks & anti-slop guard
 
 - Do not ask for information already available, inferable, previously entered, or low-value at the moment of use.
-- Mark **both** required (`*`) and optional (`(optional)`) form fields explicitly, justify sensitive requests (such as phone numbers) inline, never pre-disable Submit before click, and preserve user input across validation, navigation, auth expiry, network failure, and refresh.
+- Mark **both** required (`*`) and optional (`(optional)`) form fields explicitly, ify sensitive requests (such as phone numbers) inline, never pre-disable Submit before click, and preserve user input across validation, navigation, auth expiry, network failure, and refresh.
 - Guard `Enter`/`Escape` key handlers on search bars, chat composers, inline editors, and dialogs against active `IME` composition (`isComposing`, `markedTextRange`, `composition != null`, `hasMarkedText`).
 - Every destructive action provides proportional undo, confirmation, or explicit irreversibility friction, and labels its trigger/confirmation CTA with **`Verb + Noun`** (`Delete project`, `Cancel subscription`)—never bare `Confirm`, `OK`, `Yes`, or an unqualified verb.
 - Enforce **anti-dark-pattern flows**: symmetric Accept/Reject prominence, same-channel cancellation as easy as signup (zero Roach Motel mazes), zero pre-checked opt-ins, zero confirmshaming, and zero nested modals.

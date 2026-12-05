@@ -110,7 +110,7 @@ Reject or explicitly redesign any direction whose identity depends on a fingerpr
 | "I'll pick one strong direction myself and start coding to save time." | Unapproved guesses collapse to modal defaults. Run the Productive Friction Pause, verbalize 3–4 tail candidates with ASCII skeletons, and get sign-off first. |
 | "I described the layout in prose; an ASCII skeleton and Containment Mode are overkill." | Prose quietly reverts to hero+3-cards during Build. Lock Containment Mode (1–5), ASCII skeleton, and Rhythm & Pacing Map in `.pixelcraft/direction.md`. |
 | "I banned generic blue SaaS, so cream+serif+terracotta is safe." | Unpaired negative bans rebound straight into neo-slop. Write positive-paired taboos (`"Do X instead of Y"`) derived from real domain material and verify with the 3-point Logo-Swap Proof. |
-| "All three directions use the same layout, just light/dark/accent swaps." | Color swaps are not divergence. Apply Verbalized Tail Sampling + Ordinary Domain-Native Persona, Domain-Object Transfer, Constraint Inversion, and Anti-Reference Extraction to change structure. |
+| "All three directions use the same layout,  light/dark/accent swaps." | Color swaps are not divergence. Apply Verbalized Tail Sampling + Ordinary Domain-Native Persona, Domain-Object Transfer, Constraint Inversion, and Anti-Reference Extraction to change structure. |
 | "This direction fits best, so I'll give it straight 4s." | Unsubstantiated 4s mask bias and floor risks. Cite concrete evidence for every 3–4 score and every 0–2 risk. |
 
 ## Pre-submit checklist

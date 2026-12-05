@@ -10,6 +10,15 @@
       "submittedAt": "2026-06-17T04:40:39.332Z"
     },
     {
+      "name": "pixelcraft",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "5fa807abd8c964990736e2aede405c92c1061c1a308712f7e2b6c68166be5975",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 1",
+      "overallScore": 92.66277796903896,
+      "submittedAt": "2026-12-05T13:20:25.150Z"
+    },
+    {
       "name": "flutter-reviewer",
       "repository": "ecc",
       "hash": "f24d5cb67f995293c87228d3fb0d9f377af6901ad54314035d2993b61364db23",
@@ -17,6 +26,15 @@
       "tier": "Tier 1",
       "overallScore": 92.2942597720864,
       "submittedAt": "2026-06-17T04:40:49.151Z"
+    },
+    {
+      "name": "pixelcraft-chat-ui",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "da4031a934ba532bd7fd8730158b1ee1f0fc3f7e92c8aae2d0ce277ea43120b1",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 1",
+      "overallScore": 91.66452727663555,
+      "submittedAt": "2026-12-05T13:20:25.364Z"
     },
     {
       "name": "intent-driven-development",
@@ -109,6 +127,15 @@
       "submittedAt": "2026-10-10T06:52:16.699Z"
     },
     {
+      "name": "pixelcraft-review",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "0045f75baa36874ac8cdec54ef3eb1b2b45a4fff96094e6fe3221d45f7fbec47",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 1",
+      "overallScore": 90.08364780900622,
+      "submittedAt": "2026-12-05T13:20:25.215Z"
+    },
+    {
       "name": "gke-compute-classes",
       "repository": "google-skills",
       "hash": "fd74b9cd00895de3b43596f3059d46e0488c314424f072a788fe3bc1937dab91",
@@ -163,6 +190,15 @@
       "submittedAt": "2026-06-17T04:44:04.432Z"
     },
     {
+      "name": "pixelcraft-web",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "3d86ca2249a22cec6c020d17b949739002b4633185ec779f395cd5bc5fa38731",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 1",
+      "overallScore": 89.44520801339753,
+      "submittedAt": "2026-12-05T13:20:25.165Z"
+    },
+    {
       "name": "gke-workload-troubleshooting",
       "repository": "google-skills",
       "hash": "9a6fc7181667aa7fbb78a9b25b8fa20c8fb956ba5faa23b2bb86950453b4f528",
@@ -170,6 +206,15 @@
       "tier": "Tier 1",
       "overallScore": 89.38358627615267,
       "submittedAt": "2026-10-10T06:45:09.517Z"
+    },
+    {
+      "name": "pixelcraft-desktop",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "247c77ee8045983a3908d1d89e8cd78c2ba796fbbfa740e73b067e6b0b9df0e7",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 1",
+      "overallScore": 89.37274265530729,
+      "submittedAt": "2026-12-05T13:20:25.323Z"
     },
     {
       "name": "doubt-driven-development",
@@ -334,6 +379,15 @@
       "submittedAt": "2026-10-10T06:45:09.279Z"
     },
     {
+      "name": "pixelcraft-visual-qa",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "9e55c565e33821d35596fd6866899c08f582c86ab52601ec278408f5f346bc42",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 1",
+      "overallScore": 87.86578821026376,
+      "submittedAt": "2026-12-05T13:20:25.176Z"
+    },
+    {
       "name": "developing-genkit-js",
       "repository": "google-skills",
       "hash": "bf07a3c7bdf9cbf806ec8210c6402c6853e17620285ce3ccb21f330a655b76da",
@@ -359,6 +413,15 @@
       "tier": "Tier 1",
       "overallScore": 87.65247081023594,
       "submittedAt": "2026-06-17T04:40:44.496Z"
+    },
+    {
+      "name": "pixelcraft-patterns",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "4d4692121570d05fa3852d1724ef803c27455ede6cf6f2166ea9cb16251d64d0",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 1",
+      "overallScore": 87.6232929307012,
+      "submittedAt": "2026-12-05T13:20:25.234Z"
     },
     {
       "name": "php-reviewer",
@@ -442,6 +505,15 @@
       "submittedAt": "2026-10-10T06:45:14.242Z"
     },
     {
+      "name": "pixelcraft-mobile",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "d5ad6fa09d1532c266bc92fbc7b94f9a994e5c3fdb75810d34c4f404e4cf15e4",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 1",
+      "overallScore": 87.42102353177727,
+      "submittedAt": "2026-12-05T13:20:25.249Z"
+    },
+    {
       "name": "gke-upgrades",
       "repository": "google-skills",
       "hash": "20f64b8b1222b5e713d4ace83f21a25bf79b1a7470ca8422ffff6e4f86683711",
@@ -458,6 +530,42 @@
       "tier": "Tier 1",
       "overallScore": 87.3934015421952,
       "submittedAt": "2026-10-10T06:45:14.050Z"
+    },
+    {
+      "name": "pixelcraft-plan",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "05861f991154b4703548b238d2a40dd1bb8d6d1e0be411069a0f3991b4ff2da6",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 1",
+      "overallScore": 87.33113706649932,
+      "submittedAt": "2026-12-05T13:20:25.228Z"
+    },
+    {
+      "name": "pixelcraft-data-apps",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "b36f971e11a362f70a2d62c0a96a6abc207f853f38100ff764d4d47078f85067",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 1",
+      "overallScore": 87.31565452330832,
+      "submittedAt": "2026-12-05T13:20:25.339Z"
+    },
+    {
+      "name": "pixelcraft-tui",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "06f2965a64ecd8e73cccaa803dbe8408acea6a79c8911acec6774e809238ba6b",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 1",
+      "overallScore": 87.31188691519284,
+      "submittedAt": "2026-12-05T13:20:25.193Z"
+    },
+    {
+      "name": "pixelcraft-dataviz",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "caf7cccc3e78a8d87513749915a57307c5fe400583c34addcf754b682172a934",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 1",
+      "overallScore": 87.28393320958138,
+      "submittedAt": "2026-12-05T13:20:25.330Z"
     },
     {
       "name": "cloudflare-one",
@@ -901,6 +1009,15 @@
       "submittedAt": "2026-10-10T06:45:09.032Z"
     },
     {
+      "name": "pixelcraft-direction",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "636c7b4379c8e860428f288c78773f2556609b353b693170d894261307a7b74f",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 85.58098866611437,
+      "submittedAt": "2026-12-05T13:20:25.311Z"
+    },
+    {
       "name": "google-cloud-filestore-auditing",
       "repository": "google-skills",
       "hash": "8cb81e6daf2476f04beb09d7ad954c09e03e38ce6e0c717325d552f04de1588e",
@@ -1054,6 +1171,15 @@
       "submittedAt": "2026-06-17T04:40:46.147Z"
     },
     {
+      "name": "pixelcraft-ux",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "b6db5498102402ec84cb791a8ebb6afbe670c37ed7e8f4a524164d89a84ab0b7",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 85.0942550017092,
+      "submittedAt": "2026-12-05T13:20:25.183Z"
+    },
+    {
       "name": "cpp-coding-standards",
       "repository": "ecc",
       "hash": "752169f463ff914e81438bd46a3739c6c9e651b5ef65a0ba17d48653bbdca5d2",
@@ -1135,6 +1261,15 @@
       "submittedAt": "2026-06-17T04:40:39.764Z"
     },
     {
+      "name": "pixelcraft-handoff",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "0f0c79191b9d2a908979e06f32feb307f50b7fa827d000cce550e1de32f3bb9d",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 84.69843058847866,
+      "submittedAt": "2026-12-05T13:20:25.262Z"
+    },
+    {
       "name": "blendops-glb-web-handoff",
       "repository": "thanhnguyxnorg-blendops",
       "hash": "55716ce787662e1ebd99cbe911c81b9799763f373bf166a24d7d4872cd36e1cc",
@@ -1142,6 +1277,15 @@
       "tier": "Tier 2",
       "overallScore": 84.69706571613919,
       "submittedAt": "2026-12-05T13:19:04.858Z"
+    },
+    {
+      "name": "pixelcraft-extensions",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "facced060e6ae2eca0023fa83530410b73efe45fe36c569c5889d09ea7f66150",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 84.69301893823307,
+      "submittedAt": "2026-12-05T13:20:25.282Z"
     },
     {
       "name": "prisma-patterns",
@@ -1324,6 +1468,15 @@
       "submittedAt": "2026-10-10T06:45:08.921Z"
     },
     {
+      "name": "pixelcraft-document",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "ef1b8388f192473f5e85d5463bdbd1f4461bdcce30ed22865c415cac253f5b55",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 84.2412392926017,
+      "submittedAt": "2026-12-05T13:20:25.299Z"
+    },
+    {
       "name": "frontend-slides",
       "repository": "ecc",
       "hash": "5759ec91f3a56bbd7e1888797fbc476d8c40c11942326c7e54bd2ed0becaf5a6",
@@ -1423,6 +1576,15 @@
       "submittedAt": "2026-06-17T04:40:44.874Z"
     },
     {
+      "name": "pixelcraft-brandkit",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "03c7b71f6ecc257031e0de975e0bfbdd8acf1923c35fae5d172a5d6292f8d959",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 83.98974363604154,
+      "submittedAt": "2026-12-05T13:20:25.375Z"
+    },
+    {
       "name": "blendops-brief",
       "repository": "thanhnguyxnorg-blendops",
       "hash": "38d9d6c171ba88f28a959f51dc9348d6466114896e92badc3bf7bfbf2b37d95c",
@@ -1511,6 +1673,15 @@
       "tier": "Tier 2",
       "overallScore": 83.73886775333861,
       "submittedAt": "2026-06-17T04:40:51.900Z"
+    },
+    {
+      "name": "pixelcraft-constrained",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "adbe103fb379ea77d693ac5f77c1b52b1dd7f91897d92c54b734badb0106a6bc",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 83.71041452523829,
+      "submittedAt": "2026-12-05T13:20:25.356Z"
     },
     {
       "name": "blendops-look-check",
@@ -2071,6 +2242,15 @@
       "submittedAt": "2026-06-17T04:40:49.621Z"
     },
     {
+      "name": "pixelcraft-email",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "db295f0949a1e958d5257a3014763801b10abefa1b8ff8dd4dbc993cefe1022b",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 82.31676335815624,
+      "submittedAt": "2026-12-05T13:20:25.291Z"
+    },
+    {
       "name": "kotlin-testing",
       "repository": "ecc",
       "hash": "5554772f7ae1c11d6748d46d3934c3edfb2b707fd4cb9c85514c56191e2ea64b",
@@ -2303,6 +2483,15 @@
       "tier": "Tier 2",
       "overallScore": 82.04170866336973,
       "submittedAt": "2026-06-17T04:40:40.312Z"
+    },
+    {
+      "name": "pixelcraft-craft",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "ccb83d18b5e4bde9bc16c9fcba1c9e4a9957319736f2d4157cc3208e122de453",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 82.02955315604827,
+      "submittedAt": "2026-12-05T13:20:25.348Z"
     },
     {
       "name": "vue-patterns",
@@ -2890,6 +3079,33 @@
       "submittedAt": "2026-06-17T04:40:41.614Z"
     },
     {
+      "name": "pixelcraft-media",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "1dadf270094e4b09bc0accec8ecb5a0ca7b3db31e956224a7f389099615a687d",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 80.88557569963794,
+      "submittedAt": "2026-12-05T13:20:25.256Z"
+    },
+    {
+      "name": "pixelcraft-game-ui",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "fa181da72a18568d15a0fb486a20ee54ed64582d174138c90ac7cae10d28b618",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 80.87475154297815,
+      "submittedAt": "2026-12-05T13:20:25.273Z"
+    },
+    {
+      "name": "pixelcraft-spatial",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "798a27be972b5dd76b54f9481ab7df4cd2cda0e89bc7b8282334af28d03925f1",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 80.8362747920357,
+      "submittedAt": "2026-12-05T13:20:25.204Z"
+    },
+    {
       "name": "conversation-analyzer",
       "repository": "ecc",
       "hash": "ab7f08eaea98fe917cbd562a22c00b85a8003dc818044d683df38a9fda98f075",
@@ -2996,6 +3212,15 @@
       "tier": "Tier 2",
       "overallScore": 80.5771098211127,
       "submittedAt": "2026-10-10T06:45:12.832Z"
+    },
+    {
+      "name": "pixelcraft-accessibility",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "7e596b4f605e14d48fd96cb9f98380a35095299aa0ca4eafa60ba70baec79bec",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 80.55157385573723,
+      "submittedAt": "2026-12-05T13:20:25.381Z"
     },
     {
       "name": "agent-harness-construction",
@@ -3131,6 +3356,15 @@
       "tier": "Tier 2",
       "overallScore": 80.37616065225114,
       "submittedAt": "2026-12-05T12:51:13.384Z"
+    },
+    {
+      "name": "pixelcraft-tokens",
+      "repository": "thanhnguyxnorg-pixelcraft",
+      "hash": "a2731b06dcbd1ca638351620a78dd285c9187dc5cb8da0a20cb0a9deee4bf804",
+      "author": "thanhnguyxnagent[bot]",
+      "tier": "Tier 2",
+      "overallScore": 80.35514329498645,
+      "submittedAt": "2026-12-05T13:20:25.198Z"
     },
     {
       "name": "gan-style-harness",
