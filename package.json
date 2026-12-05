@@ -10,5 +10,11 @@
     "web:sync": "node scripts/sync-skills.js",
     "web:dev": "node scripts/sync-skills.js && npm run dev -w packages/web",
     "web:build": "node scripts/sync-skills.js && npm run build -w packages/web"
+  },
+  "overrides": {
+    "glob": "^14.0.7",
+    "test-exclude": {
+      "minimatch": "^11.0.10"
+    }
   }
 }
