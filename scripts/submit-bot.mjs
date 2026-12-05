@@ -29,6 +29,8 @@ function parseGitUrl(url) {
 }
 
 const { owner: repoOwner, repo: repoName } = parseGitUrl(repoUrl);
+const issueNumber = process.env.SUBMISSION_ISSUE_NUMBER;
+const closingLine = issueNumber && /^[1-9]\d*$/.test(issueNumber) ? `Closes #${issueNumber}` : '';
 const { auditSkill, auditSkillAsync } = await import('../packages/core/dist/index.js');
 const author = repoOwner;
 console.log(`Processing submission for repository: ${repoUrl} by author: @${author}`);
@@ -201,14 +203,15 @@ try {
   execFileSync('git', ['push', 'origin', branchName, '--force']);
   
   // Check if PR already exists
-  const existingPrsStr = execFileSync('gh', ['pr', 'list', '--head', branchName, '--json', 'url']).toString().trim();
-  const existingPrs = JSON.parse(existingPrsStr);
+  const existingPrsStr = execFileSync('gh', ['pr', 'list', '--head', branchName, '--json', 'number,url,body']).toString().trim();
+  const [existingPr] = JSON.parse(existingPrsStr);
 
   // Create Pull Request body
   const prTitle = `Submit skills from ${repoOwner}/${repoName}`;
   let prBody = `### 🎉 Successfully Audited and Prepared Skills!\n\n`;
   prBody += `This PR was automatically created by the SkillGauge Bot in response to your repository submission.\n\n`;
   prBody += `**Source Repository:** [${repoOwner}/${repoName}](${repoUrl})\n\n`;
+  if (closingLine) prBody += `${closingLine}\n\n`;
   prBody += `#### 📊 Audit Summary:\n\n`;
   prBody += `| Skill Name | Path | Score | Tier | Notes |\n`;
   prBody += `| --- | --- | --- | --- | --- |\n`;
@@ -231,8 +234,15 @@ try {
   const prBodyFile = path.join(process.cwd(), 'pr-body.txt');
   fs.writeFileSync(prBodyFile, prBody, 'utf-8');
 
-  if (existingPrs && existingPrs.length > 0) {
-    console.log(`PR already exists: ${existingPrs[0].url}. Updating branch instead...`);
+  if (existingPr) {
+    const existingBody = existingPr.body ?? '';
+    const source = `**Source Repository:** [${repoOwner}/${repoName}](`.toLowerCase();
+    const lines = existingBody.split(/\r?\n/);
+    if (closingLine && lines.some(line => line.toLowerCase().startsWith(source)) && !lines.includes(closingLine)) {
+      const body = `${existingBody.trimEnd()}\n\n${closingLine}\n`;
+      execFileSync('gh', ['pr', 'edit', String(existingPr.number), '--body', body]);
+    }
+    console.log(`PR already exists: ${existingPr.url}. Updating branch instead...`);
   } else {
     console.log('Creating Pull Request...');
     const prUrl = execFileSync('gh', ['pr', 'create', '--title', prTitle, '--body-file', prBodyFile, '--head', branchName, '--base', 'main']).toString().trim();

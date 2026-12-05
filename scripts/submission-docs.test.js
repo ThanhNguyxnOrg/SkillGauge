@@ -8,6 +8,7 @@ const root = path.join(__dirname, '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 
 const workflow = read('.github/workflows/submit-repo-bot.yml');
+const submissionBot = read('scripts/submit-bot.mjs');
 const submitSkill = read('packages/web/src/components/SubmitSkill.tsx');
 const docs = {
   'README.md': read('README.md'),
@@ -30,6 +31,14 @@ test('submission docs describe the issue, sign-in and approval steps', () => {
     assert.match(text, /GitHub issue|\[Submission\]/, file);
     assert.match(text, /signed in|sign(ed)?-in|GitHub account/i, file);
   }
+});
+
+test('the bot links issue-triggered PRs back to the intake issue', () => {
+  assert.match(workflow, /SUBMISSION_ISSUE_NUMBER: \$\{\{ github\.event\.issue\.number \}\}/);
+  assert.match(submissionBot, /const issueNumber = process\.env\.SUBMISSION_ISSUE_NUMBER/);
+  assert.match(submissionBot, /`Closes #\$\{issueNumber\}`/);
+  assert.match(submissionBot, /if \(closingLine\) prBody \+=/);
+  assert.match(submissionBot, /existingPr\.body[\s\S]*?\['pr', 'edit'/);
 });
 
 const invalidRepositoryIds = ['.', '..', '-name'].flatMap(part => [`${part}/repo`, `owner/${part}`]);
